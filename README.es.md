@@ -6,7 +6,16 @@
 
 [English](README.md) | [Instalación oficial de Tails](https://tails.net/install/)
 
-![Tails](https://img.shields.io/badge/Sistema-Tails-CC0000?style=flat-square) ![USB](https://img.shields.io/badge/Arranque-USB-222222?style=flat-square) ![Cifrado](https://img.shields.io/badge/Almacenamiento-Cifrado-CC0000?style=flat-square) ![Guía](https://img.shields.io/badge/Tipo-Guía-222222?style=flat-square)
+<p align="center">
+<img alt="Tails" src="https://img.shields.io/badge/Tails-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+<img alt="Tor" src="https://img.shields.io/badge/Tor-101015?style=for-the-badge&amp;logo=torproject&amp;logoColor=E82127">
+<img alt="USB" src="https://img.shields.io/badge/USB-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="LUKS" src="https://img.shields.io/badge/LUKS-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="Encryption" src="https://img.shields.io/badge/Encryption-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="Persistence" src="https://img.shields.io/badge/Persistence-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="Privacy" src="https://img.shields.io/badge/Privacy-101015?style=for-the-badge&amp;logoColor=E82127">
+</p>
 
 ## Descripción
 
@@ -66,3 +75,8 @@ El almacenamiento persistente **no** sustituye una copia de seguridad completa. 
 Tails ayuda a reducir riesgos para la privacidad, pero **no garantiza el anonimato**. Esta guía independiente de BLACKARCH OPS es educativa y **no está afiliada ni respaldada por el proyecto Tails**. Sigue la [documentación oficial](https://tails.net/doc/) cuando difiera de este resumen.
 
 **Referencias:** [Tails](https://tails.net/) · [Instalación](https://tails.net/install/) · [Documentación](https://tails.net/doc/)
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.) · [Whonix-Installation-Guide](https://github.com/Sylviomanuel-netizen/Whonix-Installation-Guide) · [BlackArch-Installation-Guide](https://github.com/Sylviomanuel-netizen/BlackArch-Installation-Guide) · [BlackArch-LUKS-Encryption](https://github.com/Sylviomanuel-netizen/BlackArch-LUKS-Encryption)
+
