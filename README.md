@@ -19,6 +19,29 @@
 <img alt="Privacy" src="https://img.shields.io/badge/Privacy-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
 
+## Project at a glance
+
+| **BLACKARCH OPS / PROJECT PROFILE** | **DETAILS** |
+|:---|:---|
+| **Project** | Tails Encrypted Persistence |
+| **Category** | USB installation and encrypted storage guide |
+| **Platform** | Tails Linux / USB boot |
+| **Focus** | Privacy, Tor, optional encrypted persistence |
+| **Deliverables** | English and Spanish installation documentation |
+| **Scope** | Independent educational guide, not a custom Tails distribution |
+
+## Installation roadmap
+
+| **PHASE** | **OBJECTIVE** | **SECTION** |
+|:---:|:---|:---|
+| **01** | Download Tails from the official website | [Download](#1-download-tails) |
+| **02** | Install Tails on a selected USB drive | [USB installation](#2-install-tails-on-usb) |
+| **03** | Boot Tails for the first time | [First boot](#3-boot-tails) |
+| **04** | Optionally create encrypted Persistent Storage | [Persistent Storage](#4-enable-encrypted-persistent-storage-optional) |
+| **05** | Confirm boot and persistence work | [Verification](#5-basic-verification) |
+
+> **DATA SAFETY / IMPORTANT:** Installing Tails erases the selected USB drive. Verify the target device and back up important data before proceeding.
+
 ## Overview
 
 Tails is a privacy-focused operating system that starts from a USB drive and routes its Internet connections through Tor. Optional **Persistent Storage** keeps selected data encrypted between sessions.
