@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/tails-banner.svg" alt="BLACKARCH OPS | Tails Encrypted Persistence" width="100%"></p>
+<p align="center"><img src="assets/file_00000000dc1081fb9ec6770f6523c029.png" alt="BLACKARCH OPS | Tails Encrypted Persistence" width="100%"></p>
 
 <h1 align="center">Tails Encrypted Persistence</h1>
 
