@@ -19,6 +19,29 @@
 <img alt="Privacy" src="https://img.shields.io/badge/Privacy-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
 
+## Resumen del proyecto
+
+| **BLACKARCH OPS / PERFIL DEL PROYECTO** | **DETALLES** |
+|:---|:---|
+| **Proyecto** | Tails Encrypted Persistence |
+| **Categoría** | Guía de instalación USB y almacenamiento cifrado |
+| **Plataforma** | Tails Linux / arranque USB |
+| **Enfoque** | Privacidad, Tor y persistencia cifrada opcional |
+| **Contenido** | Documentación de instalación en inglés y español |
+| **Alcance** | Guía educativa independiente, no una distribución modificada de Tails |
+
+## Ruta de instalación
+
+| **FASE** | **OBJETIVO** | **SECCIÓN** |
+|:---:|:---|:---|
+| **01** | Descargar Tails del sitio oficial | [Descarga](#1-descargar-tails) |
+| **02** | Instalar Tails en la memoria USB elegida | [Instalación USB](#2-instalar-tails-en-usb) |
+| **03** | Iniciar Tails por primera vez | [Primer arranque](#3-iniciar-tails) |
+| **04** | Crear opcionalmente almacenamiento persistente cifrado | [Persistencia](#4-activar-almacenamiento-persistente-cifrado-opcional) |
+| **05** | Comprobar arranque y persistencia | [Verificación](#5-verificación-básica) |
+
+> **SEGURIDAD DE DATOS / IMPORTANTE:** Instalar Tails borra la memoria USB seleccionada. Verifica el dispositivo de destino y respalda tus datos antes de continuar.
+
 ## Descripción
 
 Tails es un sistema operativo centrado en la privacidad que arranca desde una memoria USB y dirige sus conexiones a Internet a través de Tor. El **almacenamiento persistente** opcional permite conservar determinados datos cifrados entre sesiones.
