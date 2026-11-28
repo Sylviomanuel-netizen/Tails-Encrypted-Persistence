@@ -1,0 +1,68 @@
+<p align="center"><img src="assets/tails-banner.svg" alt="BLACKARCH OPS | Tails Encrypted Persistence" width="100%"></p>
+
+# Tails Encrypted Persistence
+
+**Guía paso a paso para instalar Tails Linux en USB y configurar almacenamiento persistente cifrado. Documentación de privacidad de BLACKARCH OPS.**
+
+[English](README.md) | [Instalación oficial de Tails](https://tails.net/install/)
+
+![Tails](https://img.shields.io/badge/Sistema-Tails-CC0000?style=flat-square) ![USB](https://img.shields.io/badge/Arranque-USB-222222?style=flat-square) ![Cifrado](https://img.shields.io/badge/Almacenamiento-Cifrado-CC0000?style=flat-square) ![Guía](https://img.shields.io/badge/Tipo-Guía-222222?style=flat-square)
+
+## Descripción
+
+Tails es un sistema operativo centrado en la privacidad que arranca desde una memoria USB y dirige sus conexiones a Internet a través de Tor. El **almacenamiento persistente** opcional permite conservar determinados datos cifrados entre sesiones.
+
+Este repositorio documenta una instalación sencilla y su configuración básica. **No** incluye una versión modificada de Tails, un instalador propio ni un sistema de cifrado desarrollado por nosotros.
+
+## Requisitos
+
+- Computadora compatible con la versión actual de Tails y capaz de arrancar desde USB.
+- Memoria USB adecuada. **Instalar Tails borra la unidad USB seleccionada.** Consulta los requisitos actuales en el sitio oficial.
+- Conexión a Internet para descargar Tails.
+- Una contraseña robusta y única si activas el almacenamiento persistente.
+
+## 1. Descargar Tails
+
+1. Visita [tails.net/install](https://tails.net/install/).
+2. Elige las instrucciones oficiales correspondientes al sistema operativo desde el que prepararás la memoria USB.
+3. Descarga Tails y sigue las indicaciones oficiales de verificación.
+
+## 2. Instalar Tails en USB
+
+1. Respalda los archivos importantes de la memoria USB de destino.
+2. Sigue las instrucciones oficiales para grabar Tails en esa memoria.
+3. **Comprueba cuidadosamente la unidad seleccionada** antes de confirmar cualquier borrado o escritura.
+4. Expulsa la memoria de forma segura al terminar.
+
+Esta guía evita comandos de escritura de discos porque los nombres de dispositivos varían y seleccionar la unidad incorrecta puede destruir datos.
+
+## 3. Iniciar Tails
+
+1. Conecta la memoria USB de Tails.
+2. Abre el menú de arranque de tu computadora y selecciona el dispositivo USB.
+3. Sigue las indicaciones de la pantalla de bienvenida de Tails.
+4. Comprueba que el escritorio se inicia normalmente.
+
+Para problemas de arranque, consulta la [guía oficial de instalación](https://tails.net/install/).
+
+## 4. Activar almacenamiento persistente cifrado (opcional)
+
+1. En Tails, abre **Persistent Storage** mediante la interfaz actual.
+2. Crea el almacenamiento persistente y establece una contraseña robusta y única.
+3. Habilita solamente las funciones de persistencia que necesites.
+4. Reinicia Tails, desbloquea el almacenamiento y comprueba que los datos seleccionados sigan disponibles.
+
+El almacenamiento persistente **no** sustituye una copia de seguridad completa. Mantén respaldos independientes de tus archivos importantes y protege la contraseña.
+
+## 5. Verificación básica
+
+- Tails arranca desde la memoria USB prevista.
+- El escritorio se inicia correctamente.
+- Si está configurado, el almacenamiento persistente se desbloquea con su contraseña.
+- Un archivo de prueba sin datos privados, guardado en una ubicación persistente, sigue disponible después de reiniciar.
+
+## Seguridad y alcance
+
+Tails ayuda a reducir riesgos para la privacidad, pero **no garantiza el anonimato**. Esta guía independiente de BLACKARCH OPS es educativa y **no está afiliada ni respaldada por el proyecto Tails**. Sigue la [documentación oficial](https://tails.net/doc/) cuando difiera de este resumen.
+
+**Referencias:** [Tails](https://tails.net/) · [Instalación](https://tails.net/install/) · [Documentación](https://tails.net/doc/)
