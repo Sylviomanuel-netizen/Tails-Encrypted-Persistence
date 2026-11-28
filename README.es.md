@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/tails-banner.svg" alt="BLACKARCH OPS | Tails Encrypted Persistence" width="100%"></p>
 
-# Tails Encrypted Persistence
+<h1 align="center">Tails Encrypted Persistence</h1>
+
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 
 **Guía paso a paso para instalar Tails Linux en USB y configurar almacenamiento persistente cifrado. Documentación de privacidad de BLACKARCH OPS.**
 
