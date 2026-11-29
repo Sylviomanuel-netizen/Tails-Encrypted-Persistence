@@ -4,10 +4,6 @@
 
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 
-**Step-by-step guide to installing Tails Linux on USB and configuring encrypted persistent storage. Privacy-focused documentation by BLACKARCH OPS.**
-
-[Español](README.es.md) | [Official Tails installation instructions](https://tails.net/install/)
-
 <p align="center">
 <img alt="Tails" src="https://img.shields.io/badge/Tails-101015?style=for-the-badge&amp;logoColor=E82127">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
@@ -18,6 +14,12 @@
 <img alt="Persistence" src="https://img.shields.io/badge/Persistence-101015?style=for-the-badge&amp;logoColor=E82127">
 <img alt="Privacy" src="https://img.shields.io/badge/Privacy-101015?style=for-the-badge&amp;logoColor=E82127">
 </p>
+
+**Step-by-step guide to installing Tails Linux on USB and configuring encrypted persistent storage. Privacy-focused documentation by BLACKARCH OPS.**
+
+[Español](README.es.md) | [Official Tails installation instructions](https://tails.net/install/)
+
+
 
 ## Project at a glance
 
